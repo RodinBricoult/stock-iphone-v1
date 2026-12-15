@@ -23,3 +23,59 @@
 .scan-feedback{min-height:0;color:#146e49;font-size:13px;font-weight:800;max-height:0;opacity:0;overflow:hidden;transition:opacity .16s,max-height .16s,margin .16s}
 .scan-feedback.visible{max-height:60px;opacity:1;margin:7px 0 9px}
 @media(prefers-reduced-motion:reduce){#reader.scan-accepted{animation:scan-confirm-reduced .24s ease-out both}@keyframes scan-confirm-reduced{50%{outline:4px solid #20a36e}100%{outline:none}}}
+
+/* Stock Bephonic V7 — connexion par code et administration du personnel. */
+.brand{font-size:15px;letter-spacing:1.15px}
+.brand small{display:none}
+.offline-pill[hidden]{display:none}
+.session-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:0 0 16px;box-shadow:var(--shadow)}
+.session-bar>div{display:grid;gap:3px;min-width:0}
+.session-bar strong{font-size:14px;overflow-wrap:anywhere}
+.session-bar span{font-size:11px;color:var(--muted)}
+.admin-zone{background:#fff;border:1px solid #c9d7e1;border-radius:17px;padding:15px 14px;box-shadow:var(--shadow);margin-top:0}
+.admin-zone.locked{background:#f8fafc;border-style:dashed}
+.admin-zone-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.admin-zone-head>div{display:grid;gap:4px}
+.admin-zone-head strong{font-size:17px;color:var(--navy)}
+.admin-zone-head small{font-size:12px;color:var(--muted)}
+.admin-zone-icon{width:38px;height:38px;border-radius:11px;background:#edf3f7;display:grid;place-items:center;font-size:20px}
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.admin-grid button{min-height:70px;border:1px solid var(--line);background:#f7fafc;color:var(--navy);border-radius:12px;padding:10px 8px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;font-size:20px;font-weight:800}
+.admin-grid button span{font-size:12px;font-weight:750}
+.admin-grid button:active{background:#e8f0f5}
+.locked-note{font-size:13px;color:var(--muted);background:#f1f5f8;border-radius:10px;padding:11px}
+.backup-panel{margin-top:14px}
+.backup-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.backup-actions .btn:last-child{grid-column:1/-1}
+.auth-panel{max-width:440px;margin:34px auto 18px;padding:23px}
+.auth-panel h1{text-align:center;margin:8px 0 10px}
+.auth-panel>.lead{text-align:center}
+.auth-mark{width:58px;height:58px;border-radius:16px;background:#37736e;color:white;display:grid;place-items:center;font-size:34px;margin:0 auto 13px}
+.pin-entry{font-size:24px;letter-spacing:8px;text-align:center;font-weight:800}
+.auth-panel form .btn{margin-top:17px}
+.auth-panel .hint{text-align:center;margin-top:18px}
+.check-row{display:flex;align-items:center;gap:10px;margin:14px 0;padding:11px 12px;border:1px solid var(--line);border-radius:11px;font-size:14px;font-weight:650}
+.check-row input{width:20px;height:20px;accent-color:var(--teal)}
+.user-card{border:1px solid var(--line);border-radius:13px;padding:13px;margin:11px 0;background:#fbfdff}
+.user-card .toolbar{margin-top:12px}
+.user-meta{color:var(--muted);font-size:12px;margin-top:7px;overflow-wrap:anywhere}
+.user-pin{color:var(--navy);font-size:14px;letter-spacing:1px;margin-left:4px}
+.resume-cart{margin:0 0 14px;min-height:48px}
+@media(max-width:380px){.session-bar{align-items:flex-start;flex-direction:column}.session-bar .btn{width:100%}.backup-actions{grid-template-columns:1fr}.backup-actions .btn:last-child{grid-column:auto}}
+
+
+/* Stock Bephonic V8 — fenêtre de décision du panier oublié. */
+.modal-backdrop{position:fixed;inset:0;z-index:1000;background:rgba(7,22,35,.68);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.pending-modal{width:min(100%,520px);max-height:min(90dvh,780px);overflow:auto;background:#fff;border-radius:20px;padding:22px 18px;box-shadow:0 24px 80px #0005}
+.pending-modal h2{margin:8px 0 12px;color:var(--navy);font-size:22px}
+.pending-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff3dc;color:#94620c;font-size:24px;font-weight:900}
+.pending-lines{border:1px solid var(--line);border-radius:13px;padding:4px 12px;margin:15px 0;max-height:250px;overflow:auto;background:#f9fbfd}
+.pending-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.pending-line:last-child{border-bottom:0}
+.pending-line span{display:grid;gap:3px;min-width:0}
+.pending-line strong{font-size:13px;overflow-wrap:anywhere}
+.pending-line small{font-size:10px;color:var(--muted)}
+.pending-line b{white-space:nowrap;font-size:13px}
+.pending-modal .btn{margin-top:9px}
+.pending-modal .btn:disabled{opacity:.45;cursor:not-allowed}
+@media(max-height:650px){.pending-modal{max-height:94dvh;padding:16px}}
