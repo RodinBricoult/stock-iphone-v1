@@ -1,6 +1,6 @@
-/* Cache Stock Bephonic V8 — conserve IndexedDB, remplace uniquement les fichiers web. */
-const CACHE='stock-bephonic-v8.0.0';
-const CORE=['./','./index.html','./styles.css','./app.js?v=8.0.0','./xlsx.js','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png'];
+/* Cache Stock Bephonic V8.1 — conserve IndexedDB, remplace uniquement les fichiers web. */
+const CACHE='stock-bephonic-v8.1.0';
+const CORE=['./','./index.html','./styles.css','./app.js?v=8.1.0','./xlsx.js','./manifest.webmanifest','./icon.svg','./apple-touch-icon.png'];
 const SCAN='https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js';
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE);try{await cache.add(new Request(SCAN,{mode:'no-cors'}))}catch(e){}await self.skipWaiting()})())});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>(k.startsWith('stock-local-')||k.startsWith('stock-bephonic-'))&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})())});
